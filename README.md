@@ -1,4 +1,4 @@
-# Jogo de moto (nome provisório)
+# Motor Vibing
 
 Jogo de relaxar: você pilota à noite por uma cidade neon, acha peças largadas na estrada, restaura na mão e vai melhorando sua moto pra sempre. Sem pressa e sem game over.
 
@@ -12,7 +12,14 @@ Jogo de relaxar: você pilota à noite por uma cidade neon, acha peças largadas
 
 ## O que já existe
 
-- [`oficina/`](oficina/index.html): protótipo do minigame de restauração. Abra o `index.html` no navegador.
+- [`index.html`](index.html): versão 3D jogável (pista neon, trânsito, grana, peças com feixe de luz, oficina que instala a peça na moto). Abra no navegador, não precisa instalar nada.
+- [`oficina/`](oficina/index.html): primeiro protótipo, só o minigame de restauração.
+
+## Rumo novo
+
+- Visual em **pixel art anos 80/90** (estrada no estilo dos jogos de corrida arcade).
+- Menu de abertura.
+- Peça aparece na bancada, você restaura, e tem a animação de instalar na moto.
 
 ## Próximos passos
 
