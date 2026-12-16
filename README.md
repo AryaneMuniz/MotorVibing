@@ -12,6 +12,8 @@ Jogo de relaxar: você pilota à noite por uma cidade neon, acha peças largadas
 
 ## O que já existe
 
+- [`pixel/`](pixel/index.html): **versão pixel art anos 80/90** (a principal daqui pra frente). Menu inicial, configurações (música liga/desliga, 3 faixas, volumes), pausa, estrada com curvas e morros, trânsito, grana, caixas de peça, oficina pixel a pixel e animação de instalar a peça na moto. Funciona no celular com botões na tela.
+
 - [`index.html`](index.html): versão 3D jogável (pista neon, trânsito, grana, peças com feixe de luz, oficina que instala a peça na moto). Abra no navegador, não precisa instalar nada.
 - [`oficina/`](oficina/index.html): primeiro protótipo, só o minigame de restauração.
 
